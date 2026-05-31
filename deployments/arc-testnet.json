@@ -1,0 +1,8 @@
+{
+  "chainId": 5042002,
+  "rpc": "https://rpc.testnet.arc.network",
+  "contract": "ArcUsdMilestoneVault",
+  "address": "0xCf9f756cA3444cCB28B77AE09242709d5191B5a4",
+  "txHash": "0xf1b4c5b5b96f0eb29cb994524625b8fdddfa533733c10efa1c9860ee5dcac932",
+  "deployer": "0xF226712E3Bb91156E985eb995E1ae524Ca8896EC"
+}
